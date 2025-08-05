@@ -166,11 +166,20 @@
             pointer-events: none;
         }
 
+        /* Logo Styles */
+        .logo {
+            width: 150px;
+            height: auto;
+            margin-bottom: 20px;
+            animation: fadeIn 1s ease-out;
+        }
+
         @media (max-width: 600px) {
             .welcome-title { font-size: 2rem; }
             .welcome-subtitle { font-size: 1.2rem; }
             .countdown { flex-direction: column; gap: 0.5rem; }
             .countdown-number { font-size: 2rem; }
+            .logo { width: 100px; }
         }
     </style>
 </head>
@@ -179,6 +188,8 @@
     <div class="embers" id="embers"></div>
     
     <div class="welcome-container">
+        <!-- Logo Image Added Here -->
+        <img src="../01.png" alt="OY Jewels Logo" class="logo">
         <h1 class="welcome-title">🎉 The Countdown Begins!</h1>
         <p class="welcome-subtitle">OY Jewells Launches In Just!
 Stay Tuned!</p>
